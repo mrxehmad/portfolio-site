@@ -26,24 +26,24 @@ const links = [
     icon: MessageCircle,
     color: "#5865F2"
   },
-  {
-    name: "X (Twitter)",
-    url: "https://x.com/Ehmi0k",
-    icon: Twitter,
-    color: "#000000"
-  },
+  // {
+  //   name: "X (Twitter)",
+  //   url: "https://x.com/Ehmi0k",
+  //   icon: Twitter,
+  //   color: "#000000"
+  // },
   {
     name: "Telegram",
     url: "https://t.me/xehmi",
     icon: Send,
     color: "#26A5E4"
   },
-  {
-    name: "Snapchat",
-    url: "https://snapchat.com/add/xehmii",
-    icon: MessageCircle,
-    color: "#FFFC00"
-  },
+  // {
+  //   name: "Snapchat",
+  //   url: "https://snapchat.com/add/xehmii",
+  //   icon: MessageCircle,
+  //   color: "#FFFC00"
+  // },
   {
     name: "Twitch",
     url: "https://www.twitch.tv/ehm_s",
