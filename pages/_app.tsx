@@ -10,6 +10,7 @@ import Router from "next/router";
 import { Toaster } from "react-hot-toast";
 import NProgress from "nprogress";
 import { useEffect, useState } from "react";
+import Head from "next/head";
 
 Router.events.on("routeChangeStart", () => NProgress.start());
 Router.events.on("routeChangeComplete", () => NProgress.done());
@@ -28,6 +29,13 @@ function MyApp({ Component, pageProps }) {
   }, [isDarkTheme]);
   return (
     <>
+      <Head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6116904596263046"
+          crossOrigin="anonymous"
+        />
+      </Head>
       <Navbar setDarkTheme={setDarkTheme} isDarkTheme={isDarkTheme} />
       <Component {...pageProps} />
       <Toaster />
