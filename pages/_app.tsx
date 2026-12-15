@@ -5,6 +5,7 @@ import "@fontsource/poppins/600.css";
 import "@fontsource/poppins/700.css";
 import "@fontsource/poppins/900.css";
 import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 import Router from "next/router";
 
 import { Toaster } from "react-hot-toast";
@@ -38,6 +39,7 @@ function MyApp({ Component, pageProps }) {
       </Head>
       <Navbar setDarkTheme={setDarkTheme} isDarkTheme={isDarkTheme} />
       <Component {...pageProps} />
+      <Footer isDarkTheme={isDarkTheme} />
       <Toaster />
     </>
   );
